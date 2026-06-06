@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goal Creator"
+  short_description: "Turn prompts into final-state goals."
+  default_prompt: "Turn this request into a durable Codex goal with a verifiable final state, validate its length, and manage it until completion."
